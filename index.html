@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML Example | Balint's Portfolio</title>
+    <meta name="description" content="Learn about Balint, a passionate learner exploring semantic HTML and modern web development. Discover projects, skills, and contact information.">
+    <meta name="keywords" content="Semantic HTML, Web Development, Accessibility, Portfolio, Skills, Projects, Contact">
+    <meta name="author" content="Balint">
+    <link rel="canonical" href="https://yourdomain.com/index.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Semantic HTML Example | Balint's Portfolio">
+    <meta property="og:description" content="Learn about Balint, a passionate learner exploring semantic HTML and modern web development. Discover projects, skills, and contact information.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/index.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=150&q=80">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Semantic HTML Example | Balint's Portfolio">
+    <meta name="twitter:description" content="Learn about Balint, a passionate learner exploring semantic HTML and modern web development. Discover projects, skills, and contact information.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=150&q=80">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header role="banner">
+        <h1>Welcome to Semantic HTML</h1>
+        <nav role="navigation">
+            <button id="hamburger" aria-label="Toggle navigation menu" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="mainmenu">
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main role="main">
+        <article id="article" role="article"></article>
+            <h2>Understanding Semantic HTML</h2>
+            <p>
+                Semantic HTML uses elements that clearly describe their meaning in a human- and machine-readable way. Examples include &lt;header&gt;, &lt;article&gt;, and &lt;footer&gt;.
+            </p>
+        </article>
+    </main>
+    <section id="about-me">
+        <h2>About Me</h2>
+        <p>
+            <img class="about-img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=150&q=80" alt="Portrait of Balint, web developer, with a fox in nature" width="75" height="75" loading="lazy">
+            <br/>
+            <br/>
+            Hi, I'm Balint, a passionate learner exploring semantic HTML and modern web development. I enjoy building accessible and well-structured websites.
+        </p>
+
+        
+    <section id="projects">
+        <h2>Projects</h2>
+        <input type="text" id="project-filter" placeholder="Filter projects..." style="margin-bottom:1rem; padding:0.5rem; width:100%; max-width:320px;">
+        <div class="projects-container">
+            <div class="project-card" data-title="Semantic HTML Example">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=320&q=80" alt="Semantic HTML Example Screenshot" class="project-img" width="100%" height="120">
+                <strong>Semantic HTML Example</strong>
+                <p>A demo site showcasing semantic HTML elements.</p>
+            </div>
+            <div class="project-card" data-title="Portfolio Website">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=320&q=80" alt="Portfolio Website Screenshot" class="project-img" width="100%" height="120">
+                <strong>Portfolio Website</strong>
+                <p>My personal portfolio built with modern web technologies.</p>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>Accessibility</li>
+            <li>Version Control (Git)</li>
+        </ul>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit">Send</button>
+            </form>
+    </section>
+    <footer id="footer" role="contentinfo">
+        <p>&copy; 2024 Semantic HTML Example. All rights reserved.</p>
+        <nav aria-label="Footer Navigation">
+            <ul>
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- Lightbox overlay -->
+<div id="lightbox" class="lightbox-overlay" style="display:none;">
+    <span class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</span>
+    <img id="lightbox-img" src="" alt="Project Image" />
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
